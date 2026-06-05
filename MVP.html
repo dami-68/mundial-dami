@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estrellas del Torneo (MVPs) - FIFA 2026 Premium ⚽💎</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body {
+            background-color: #0b0c10;
+            color: #f5f5f7;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+        }
+
+        .elegant-nav {
+            background-color: rgba(11, 12, 16, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.7);
+        }
+
+        .navbar-brand {
+            font-weight: 300;
+            letter-spacing: 3px;
+            color: #ffffff !important;
+        }
+        
+        .navbar-brand strong {
+            color: #d4af37;
+            font-weight: 700;
+        }
+
+        .elegant-nav .nav-link-custom {
+            color: #a9a9a9;
+            font-weight: 400;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .elegant-nav .nav-link-custom:hover, 
+        .elegant-nav .nav-link-custom.active {
+            color: #d4af37 !important;
+            background-color: rgba(212, 175, 55, 0.05);
+            box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.3);
+        }
+
+        .elegant-toggler {
+            border: 1px solid rgba(212, 175, 55, 0.4) !important;
+        }
+
+        .elegant-toggler .navbar-toggler-icon {
+            filter: invert(1) sepia(1) saturate(5) hue-rotate(15deg);
+        }
+
+        .text-gold-title {
+            background: linear-gradient(135deg, #ffffff 30%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .mvp-luxury-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            height: 100%;
+        }
+
+        .mvp-luxury-card:hover {
+            border-color: rgba(212, 175, 55, 0.35);
+            background: rgba(255, 255, 255, 0.05);
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+        }
+
+        .mvp-stats-box {
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            border-radius: 8px;
+            padding: 12px;
+        }
+
+        .stat-label {
+            font-size: 0.7rem;
+            color: #a9a9a9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .stat-value {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #d4af37;
+        }
+
+        .player-badge {
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 4px 10px;
+            border-radius: 4px;
+            background: rgba(212, 175, 55, 0.1);
+            color: #d4af37;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg elegant-nav sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">FIFA <strong>2026</strong></a>
+            
+            <button class="navbar-toggler elegant-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#elegantNavbar" aria-controls="elegantNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="elegantNavbar">
+                <div class="navbar-nav gap-2 mt-3 mt-lg-0">
+                    <a href="index.html" class="nav-link-custom">Inicio</a>
+                    <a href="Datos.html" class="nav-link-custom">Datos</a>
+                    <a href="Estast.html" class="nav-link-custom">Estadísticas</a>
+                    <a href="Grupos.html" class="nav-link-custom">Grupos</a>
+                    <a href="Horarios.html" class="nav-link-custom">Horarios</a>
+                    <a href="MVP.html" class="nav-link-custom active">MVPs</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container my-5 text-center">
+        <span class="text-uppercase text-muted small d-block mb-2" style="letter-spacing: 3px;">Candidatos al Balón de Oro</span>
+        <h1 class="display-4 text-gold-title">Figuras a Seguir (MVPs)</h1>
+        <p class="lead text-white-50 mx-auto" style="max-width: 600px; font-weight: 300;">Los atletas de élite proyectados para marcar la diferencia y alcanzar la gloria absoluta en Norteamérica.</p>
+    </header>
+
+    <main class="container my-5">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            
+            <div class="col">
+                <div class="mvp-luxury-card p-4 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="player-badge">Delantero</span>
+                            <span class="text-white-50 small fw-bold">#10</span>
+                        </div>
+                        <h2 class="h3 text-white fw-light mb-1">Kylian <span class="fw-bold text-white">Mbappé</span></h2>
+                        <p class="text-muted small mb-4">Francia 🇫🇷 — Real Madrid C.F.</p>
+                        <p class="text-white-50 small lh-lg">Dueño de una velocidad estruendosa y una definición impecable en momentos decisivos. Busca liderar a 'Les Bleus' hacia otra final histórica.</p>
+                    </div>
+                    <div class="mvp-stats-box mt-4">
+                        <div class="row text-center">
+                            <div class="col-4 border-end border-secondary border-opacity-20">
+                                <div class="stat-label">Ritmo</div>
+                                <div class="stat-value">97</div>
+                            </div>
+                            <div class="col-4 border-end border-secondary border-opacity-20">
+                                <div class="stat-label">Tiro</div>
+                                <div class="stat-value">92</div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-label">Regate</div>
+                                <div class="stat-value">93</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="mvp-luxury-card p-4 d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="player-badge">Mediocampista</span>
+                            <span class="text-white-50 small fw-bold">#5</span>
+                        </div>
+                        <h2 class="h3 text-white fw-light mb-1">Jude <span class="fw-bold text-white">Bellingham</span></h2>
+                        <p class="text-muted small mb-4">Inglaterra 🏴󠁧󠁢󠁥󠁮󠁧󠁿 — Real Madrid C.F.</p>
+                        <p class="text-white-50 small lh-lg">Presencia imponente en el centro del campo. Su despliegue físico y constante llegada al área rival lo convierten en el motor del conjunto inglés.</p>
+                    </div>
+                    <div class="mvp-stats-box mt-4">
+                        <div class="row text-center">
+                            <div class="col-4 border-end border-secondary border-opacity-20">
+                                <div class="stat-label">Físico</div>
+                                <div class="stat-value">89</div>
+                            </div>
+                            <div class="col-4 border-end border-secondary border-opacity-20">
+                                <div class="stat-label">Pase</div>
+                                <div class="stat-value">88</div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-label">Tiro</div>
+                                <div class="stat-value">86</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="mvp-luxury-card p-4 d-flex flex-column justify-content-between" style="border-color: rgba(212, 175, 55, 0.2);">
+                    <div>
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="player-badge" style="background-color: rgba(212, 175, 55, 0.2);">Extremo</span>
+                            <span class="text-warning small fw-bold">#7</span>
+                        </div>
+                        <h2 class="h3 text-gold-title mb-1">Vinícius <span class="fw-bold text-white">Júnior</span></h2>
+                        <p class="text-muted small mb-4">Brasil 🇧🇷 — Real Madrid C.F.</p>
+                        <p class="text-white-50 small lh-lg">El desequilibrio puro personificado en la banda. Su habilidad letal en el uno contra uno es la carta principal del "Scratch" para buscar la sexta corona.</p>
+                    </div>
+                    <div class="mvp-stats-box mt-4">
+                        <div class="row text-center">
+                            <div class="col-4 border-end border-secondary border-opacity-20">
+                                <div class="stat-label">Ritmo</div>
+                                <div class="stat-value">95</div>
+                            </div>
+                            <div class="col-4 border-end border-secondary border-opacity-20">
+                                <div class="stat-label">Regate</div>
+                                <div class="stat-value">94</div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-label">Tiro</div>
+                                <div class="stat-value">84</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-center py-4 mt-5 border-top border-secondary border-opacity-10">
+        <p class="mb-0 text-muted small" style="letter-spacing: 2px;">© 2026 — DESARROLLADO EN LA CARPETA DAMIAN2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

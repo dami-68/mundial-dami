@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadísticas e Historia - FIFA 2026 Premium ⚽📈</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body {
+            background-color: #0b0c10;
+            color: #f5f5f7;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            min-height: 100vh;
+        }
+
+        .elegant-nav {
+            background-color: rgba(11, 12, 16, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.7);
+        }
+
+        .navbar-brand {
+            font-weight: 300;
+            letter-spacing: 3px;
+            color: #ffffff !important;
+        }
+        
+        .navbar-brand strong {
+            color: #d4af37;
+            font-weight: 700;
+        }
+
+        .elegant-nav .nav-link-custom {
+            color: #a9a9a9;
+            font-weight: 400;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .elegant-nav .nav-link-custom:hover, 
+        .elegant-nav .nav-link-custom.active {
+            color: #d4af37 !important;
+            background-color: rgba(212, 175, 55, 0.05);
+            box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.3);
+        }
+
+        .elegant-toggler {
+            border: 1px solid rgba(212, 175, 55, 0.4) !important;
+        }
+
+        .elegant-toggler .navbar-toggler-icon {
+            filter: invert(1) sepia(1) saturate(5) hue-rotate(15deg);
+        }
+
+        .text-gold-title {
+            background: linear-gradient(135deg, #ffffff 30%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .stats-luxury-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 14px;
+            padding: 30px;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .stats-luxury-card:hover {
+            border-color: rgba(212, 175, 55, 0.25);
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .history-year {
+            font-family: 'Georgia', serif;
+            color: #d4af37;
+            font-size: 1.6rem;
+            font-weight: bold;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .table-luxury {
+            color: #f5f5f7 !important;
+        }
+        
+        .table-luxury th {
+            color: #d4af37 !important;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3) !important;
+        }
+
+        .table-luxury td {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03) !important;
+            padding: 12px 8px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg elegant-nav sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">FIFA <strong>2026</strong></a>
+            
+            <button class="navbar-toggler elegant-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#elegantNavbar" aria-controls="elegantNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse justify-content-end" id="elegantNavbar">
+                <div class="navbar-nav gap-2 mt-3 mt-lg-0">
+                    <a href="index.html" class="nav-link-custom">Inicio</a>
+                    <a href="Datos.html" class="nav-link-custom">Datos</a>
+                    <a href="Estast.html" class="nav-link-custom active">Estadísticas</a>
+                    <a href="Grupos.html" class="nav-link-custom">Grupos</a>
+                    <a href="Horarios.html" class="nav-link-custom">Horarios</a>
+                    <a href="MVP.html" class="nav-link-custom">MVPs</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container my-5 text-center">
+        <span class="text-uppercase text-muted small d-block mb-2" style="letter-spacing: 3px;">Legado y Números</span>
+        <h1 class="display-4 text-gold-title">Estadísticas e Hitos Históricos</h1>
+        <p class="lead text-white-50 mx-auto" style="max-width: 600px; font-weight: 300;">Un recorrido selecto por los momentos cumbre y las marcas vigentes en la historia de las Copas del Mundo.</p>
+    </header>
+
+    <main class="container my-5">
+        <div class="row g-5">
+            
+            <div class="col-lg-7">
+                <h2 class="h4 text-white mb-4 fw-light" style="letter-spacing: 1px;">Evolución de la Gloria</h2>
+                
+                <div class="row g-4">
+                    <div class="col-12">
+                        <div class="stats-luxury-card">
+                            <div class="history-year">1930</div>
+                            <h3 class="h5 text-white mb-2">El Génesis en Montevideo</h3>
+                            <p class="text-white-50 small lh-lg mb-0">Uruguay se transformó en el punto de partida oficial al organizar y conquistar la edición inaugural, estableciendo los cimientos de la máxima fiesta del deporte global.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="stats-luxury-card">
+                            <div class="history-year">1970</div>
+                            <h3 class="h5 text-white mb-2">El Olimpo del Rey Pelé</h3>
+                            <p class="text-white-50 small lh-lg mb-0">El Estadio Azteca atestiguó la cumbre estética del fútbol arte. Brasil maravilló al planeta y Pelé se consolidó como la deidad máxima de los mundiales.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="stats-luxury-card">
+                            <div class="history-year">1986</div>
+                            <h3 class="h5 text-white mb-2">La Consagración del Genio</h3>
+                            <p class="text-white-50 small lh-lg mb-0">Nuevamente en suelo mexicano, Diego Armando Maradona pintó su obra maestra indiscutible, firmando el antológico 'Gol del Siglo' ante el combinado de Inglaterra.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <h2 class="h4 text-white mb-4 fw-light" style="letter-spacing: 1px;">Líderes Históricos</h2>
+                
+                <div class="stats-luxury-card">
+                    <div class="table-responsive">
+                        <table class="table table-borderless table-luxury align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Categoría</th>
+                                    <th scope="col">Poseedor</th>
+                                    <th scope="col" class="text-end">Cifra</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Más Copas Ganadas</td>
+                                    <td class="fw-bold">Brasil 🇧🇷</td>
+                                    <td class="text-end text-warning fw-bold">5</td>
+                                </tr>
+                                <tr>
+                                    <td>Máximo Goleador</td>
+                                    <td>Miroslav Klose 🇩🇪</td>
+                                    <td class="text-end text-warning fw-bold">16</td>
+                                </tr>
+                                <tr>
+                                    <td>Más Partidos Jugados</td>
+                                    <td>Lionel Messi 🇦🇷</td>
+                                    <td class="text-end text-warning fw-bold">26</td>
+                                </tr>
+                                <tr>
+                                    <td>Más Goles en un Mundial</td>
+                                    <td>Just Fontaine 🇫🇷</td>
+                                    <td class="text-end text-warning fw-bold">13</td>
+                                </tr>
+                                <tr>
+                                    <td>Único Bicampeón DT</td>
+                                    <td>Vittorio Pozzo 🇮🇹</td>
+                                    <td class="text-end text-warning fw-bold">2</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
